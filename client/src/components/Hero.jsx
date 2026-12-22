@@ -4,11 +4,20 @@ import { ArrowUpRight } from "lucide-react";
 export default function Hero({ onBegin }) {
   return (
     <div className="relative z-10 flex min-h-screen flex-col items-center justify-center px-6 text-center">
+      <motion.span
+        initial={{ opacity: 0, y: 8 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+        className="font-mono-metric text-xs uppercase tracking-[0.35em] text-signal-cyan/80"
+      >
+        Career Nexus
+      </motion.span>
+
       <motion.h1
         initial={{ opacity: 0, y: 24, filter: "blur(6px)" }}
         animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
         transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
-        className="font-display text-3xl font-medium leading-[0.98] text-balance max-w-4xl"
+        className="font-display text-3xl font-medium leading-[0.98] text-balance mt-6 max-w-4xl"
       >
         Deconstruct
         <br />
